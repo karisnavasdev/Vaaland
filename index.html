@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viking Haaland — $VAALAND</title>
+  <meta name="description" content="Viking Haaland ($VAALAND) — The Norse warrior of Solana. Raid the charts. Claim your glory.">
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cinzel+Decorative:wght@400;700;900&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="rune-border rune-border--top"></div>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="#" class="nav__brand">
+        <img src="logo.jpg" alt="Viking Haaland Logo" class="nav__logo">
+        <span class="nav__title">Viking Haaland</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#saga">The Saga</a></li>
+        <li><a href="#treasury">Treasury</a></li>
+        <li><a href="#hall">The Hall</a></li>
+      </ul>
+      <a href="https://pump.fun/coin/VaalandPump" target="_blank" rel="noopener noreferrer" class="btn btn--gold btn--sm">Buy Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__fog"></div>
+      <div class="hero__content">
+        <div class="hero__emblem">
+          <img src="logo.jpg" alt="Viking Haaland" class="hero__logo">
+          <div class="hero__ring"></div>
+        </div>
+        <p class="hero__rune">ᚠ ᚱ ᚬ ᛘ ᚦ ᛖ ᚱ</p>
+        <h1 class="hero__title">Viking Haaland</h1>
+        <p class="hero__ticker">$VAALAND</p>
+        <p class="hero__tagline">Born of the frozen North. Forged on Solana. Destined to raid the charts.</p>
+        <div class="hero__actions">
+          <a href="https://pump.fun/coin/VaalandPump" target="_blank" rel="noopener noreferrer" class="btn btn--gold btn--lg">
+            <span class="btn__icon">⚔</span> Buy Now
+          </a>
+          <a href="https://dexscreener.com/solana/VaalandPump" target="_blank" rel="noopener noreferrer" class="btn btn--stone btn--lg">
+            <span class="btn__icon">📜</span> DexScreener
+          </a>
+        </div>
+      </div>
+      <div class="hero__scroll">
+        <span>Descend into the saga</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- THE SAGA -->
+    <section id="saga" class="section saga">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__rune">ᚱ ᚢ ᚾ ᛖ ᛋ</span>
+          <h2 class="section__title">The Saga of Vaaland</h2>
+          <div class="section__divider">
+            <span>᛭</span><span>᛭</span><span>᛭</span>
+          </div>
+        </div>
+        <div class="parchment">
+          <div class="parchment__corner parchment__corner--tl"></div>
+          <div class="parchment__corner parchment__corner--tr"></div>
+          <div class="parchment__corner parchment__corner--bl"></div>
+          <div class="parchment__corner parchment__corner--br"></div>
+          <div class="parchment__content">
+            <p class="saga__lead">In the age of memecoins, when the seas of Solana churned with fortune and folly, a warrior arose from the fjords of legend.</p>
+            <p><strong>Viking Haaland</strong> — ticker <strong>$VAALAND</strong> — is no ordinary token. He is the berserker striker of the blockchain, clad in fur and fury, wielding the battle-axe of pure degen energy. Where others hesitate, Vaaland charges. Where others retreat, he scores.</p>
+            <p>Carved from the ancient runes of Pump.fun and launched upon the sacred waters of PumpSwap, $VAALAND summons the spirit of the Norse raiders who feared nothing and conquered all. This is not a coin — it is a <em>blood oath</em> to the community of warriors who dare to hold.</p>
+            <p>Join the longship. Feel the thunder of the oars. Watch as Viking Haaland storms the shores of Valhalla — one green candle at a time.</p>
+            <blockquote class="saga__quote">
+              "He does not walk — he raids. He does not trade — he conquers."
+              <cite>— The Elder Scrolls of Solana</cite>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TREASURY / CA -->
+    <section id="treasury" class="section treasury">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__rune">ᛏ ᚱ ᛖ ᚨ ᛋ ᚢ ᚱ ᛁ ᛖ ᛋ</span>
+          <h2 class="section__title">The Sacred Contract</h2>
+          <div class="section__divider">
+            <span>᛭</span><span>᛭</span><span>᛭</span>
+          </div>
+        </div>
+        <div class="ca-stone">
+          <div class="ca-stone__rune-top">ᚠ</div>
+          <p class="ca-stone__label">Contract Address (CA)</p>
+          <div class="ca-stone__address" id="ca-address">VaalandPump</div>
+          <button class="btn btn--gold" id="copy-ca" aria-label="Copy contract address">
+            <span class="btn__icon">ᚱ</span> Copy Rune
+          </button>
+          <p class="ca-stone__hint" id="copy-feedback"></p>
+        </div>
+        <div class="treasury__actions">
+          <a href="https://pump.fun/coin/VaalandPump" target="_blank" rel="noopener noreferrer" class="btn btn--gold btn--lg">
+            <span class="btn__icon">⚔</span> Raid on Pump.fun
+          </a>
+          <a href="https://dexscreener.com/solana/VaalandPump" target="_blank" rel="noopener noreferrer" class="btn btn--stone btn--lg">
+            <span class="btn__icon">👁</span> Scout on DexScreener
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEME HALL -->
+    <section id="hall" class="section hall">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__rune">ᚹ ᚨ ᛚ ᚺ ᚨ ᛚ ᛚ ᚨ</span>
+          <h2 class="section__title">The Warriors' Hall</h2>
+          <div class="section__divider">
+            <span>᛭</span><span>᛭</span><span>᛭</span>
+          </div>
+          <p class="section__subtitle">Relics of the raid — scrolls of glory etched in meme</p>
+        </div>
+        <div class="gallery">
+          <div class="gallery__item"><img src="meme/1.jpg" alt="Viking Haaland meme 1" loading="lazy"></div>
+          <div class="gallery__item"><img src="meme/4.jpg" alt="Viking Haaland meme 2" loading="lazy"></div>
+          <div class="gallery__item"><img src="meme/5.jpg" alt="Viking Haaland meme 3" loading="lazy"></div>
+          <div class="gallery__item"><img src="meme/32.jpg" alt="Viking Haaland meme 4" loading="lazy"></div>
+          <div class="gallery__item"><img src="meme/56.jpg" alt="Viking Haaland meme 5" loading="lazy"></div>
+          <div class="gallery__item"><img src="meme/123.jpg" alt="Viking Haaland meme 6" loading="lazy"></div>
+          <div class="gallery__item"><img src="meme/141.jpg" alt="Viking Haaland meme 7" loading="lazy"></div>
+          <div class="gallery__item"><img src="meme/414.jpg" alt="Viking Haaland meme 8" loading="lazy"></div>
+          <div class="gallery__item"><img src="meme/551.jpg" alt="Viking Haaland meme 9" loading="lazy"></div>
+          <div class="gallery__item"><img src="meme/1221.jpg" alt="Viking Haaland meme 10" loading="lazy"></div>
+          <div class="gallery__item"><img src="meme/123123.jpg" alt="Viking Haaland meme 11" loading="lazy"></div>
+          <div class="gallery__item"><img src="meme/1313.jpg" alt="Viking Haaland meme 12" loading="lazy"></div>
+          <div class="gallery__item"><img src="meme/45551.jpg" alt="Viking Haaland meme 13" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta">
+      <div class="container">
+        <div class="cta__shield">
+          <img src="logo.jpg" alt="Vaaland" class="cta__logo">
+          <h2 class="cta__title">Join the Raid</h2>
+          <p class="cta__text">The longship sets sail. Will you be aboard when Viking Haaland reaches Valhalla?</p>
+          <div class="cta__actions">
+            <a href="https://pump.fun/coin/VaalandPump" target="_blank" rel="noopener noreferrer" class="btn btn--gold btn--lg">Buy $VAALAND</a>
+            <a href="https://dexscreener.com/solana/VaalandPump" target="_blank" rel="noopener noreferrer" class="btn btn--stone btn--lg">View Chart</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="logo.jpg" alt="Vaaland" class="footer__logo">
+        <span>Viking Haaland · $VAALAND</span>
+      </div>
+      <p class="footer__disclaimer">This is a memecoin with no intrinsic value. Trade at your own risk. Not financial advice.</p>
+      <p class="footer__rune">ᚠ ᚢ ᚱ ᛁ ᛋ ᛏ ᚢ ᚱ ᛖ ᛋ ᛏ ᚱ ᛖ ᚾ ᚷ ᛏ ᚺ</p>
+    </div>
+  </footer>
+
+  <div class="rune-border rune-border--bottom"></div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lightbox-close" aria-label="Close">&times;</button>
+    <img src="" alt="Viking Haaland meme" class="lightbox__img" id="lightbox-img">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
