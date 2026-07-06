@@ -1,5 +1,5 @@
 (function () {
-  const CA = 'VaalandPump';
+  const CA = '6uYAQyXYMQ5sTNPRZmYSVMGTAzgkTrK5mGtHpPYCpump';
 
   const copyBtn = document.getElementById('copy-ca');
   const caAddress = document.getElementById('ca-address');

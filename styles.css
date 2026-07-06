@@ -161,6 +161,60 @@ a:hover {
   color: var(--gold-light);
 }
 
+.nav__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 38px;
+  height: 38px;
+  border: 2px solid var(--bronze);
+  border-radius: 50%;
+  color: var(--text-light);
+  background: linear-gradient(180deg, #3a3228 0%, #1a1612 100%);
+  transition: all 0.3s ease;
+}
+
+.social-link:hover {
+  color: var(--gold-light);
+  border-color: var(--gold);
+  box-shadow: 0 0 16px var(--rune-glow);
+}
+
+.social-link__icon {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+.social-link--footer {
+  width: auto;
+  height: auto;
+  border-radius: 4px;
+  padding: 0.6rem 1.25rem;
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.social-link--footer:hover {
+  color: var(--gold-light);
+}
+
+.btn__svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
 /* ---- Buttons ---- */
 .btn {
   display: inline-flex;
@@ -718,6 +772,10 @@ a:hover {
   font-size: 0.9rem;
   letter-spacing: 0.1em;
   color: var(--text-muted);
+}
+
+.footer__social {
+  margin-top: 0.25rem;
 }
 
 .footer__logo {
